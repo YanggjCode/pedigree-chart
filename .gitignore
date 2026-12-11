@@ -1,0 +1,6 @@
+pedigree/target/
+dist/innosetup/
+dist/*.exe
+*.exe
+*.zip
+*.dll

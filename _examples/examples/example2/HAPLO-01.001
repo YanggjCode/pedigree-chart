@@ -1,0 +1,224 @@
+ 
+                     p737; Chr 22; Tue Jul  6 17:13:14 2004  
+ 
+                     Haplotyping Results from SimWalk2 2.82
+ 
+ 
+ The results for the pedigree named: example2      
+ which is pedigree number:           001
+ 
+ This haplotype run has the label:   01
+ The number of individuals is:       23   
+ 
+  NAME     MOTHER   FATHER SEX TRAIT    MARKERS
+ 
+M 1.1                        M          5   3   7   6   
++                                       =---=---=---=   
+P 1.1                        M          4   3   7   6   
+                                                        
+ 
+M 1.2                        F          2   3   6   2   
++                                       =---=---=---=   
+P 1.2                        F          6   3   7   1   
+                                                        
+ 
+M 2.6                        M 1        5   3   8   5   
++                                       =---=--------   
+P 2.6                        M 1        5   3   7   6   
+                                                        
+ 
+M 40001    1.2      1.1      F 1        2   3   6   2   
++                                       -------------   
+P 40001    1.2      1.1      F 1        4   3   7   6   
+                                                        
+ 
+M 40002    1.2      1.1      F 2        6   3   7   2   
++                                       ----------^--   
+P 40002    1.2      1.1      F 2        5   3   7   6   
+                                                        
+ 
+M 40003                      M 1        7   3   7   7   
++                                       -------------   
+P 40003                      M 1        5   3   1   6   
+                                                        
+ 
+M 40004    40002    40003    M 2        6   3   7   2   
++                                       ----------V--   
+P 40004    40002    40003    M 2        7   3   7   6   
+                                                        
+ 
+M 40005    40002    40003    M 1        5   3   7   6   
++                                       -------------   
+P 40005    40002    40003    M 1        5   3   1   6   
+                                                        
+ 
+M 40006    40002    40003    M 1        6   3   7   2   
++                                       =------------   
+P 40006    40002    40003    M 1        7   3   7   7   
+                                                        
+ 
+M 40007    40002    40003    M 1        5   3   7   6   
++                                       =-----------=   
+P 40007    40002    40003    M 1        7   3   7   7   
+                                                        
+ 
+M 40008    40002    40003    M 2        6   3   7   2   
++                                       -------------   
+P 40008    40002    40003    M 2        7   3   7   7   
+                                                        
+ 
+M 40009    40002    40003    F 2        6   3   7   2   
++                                       ------------=   
+P 40009    40002    40003    F 2        7   3   7   7   
+                                                        
+ 
+M 40010    1.2      1.1      F 2        6   3   7   1   
++                                       -------------   
+P 40010    1.2      1.1      F 2        4   3   7   6   
+                                                        
+ 
+M 40011    40010    2.6      M 1        6   3   7   1   
++                                       -------------   
+P 40011    40010    2.6      M 1        5   3   8   5   
+                                                        
+ 
+M 40012    40010    2.6      M 1        6   3   7   1   
++                                       ------------=   
+P 40012    40010    2.6      M 1        5   3   8   5   
+                                                        
+ 
+M 40013    40010    2.6      F 2        4   3   7   6   
++                                       -------------   
+P 40013    40010    2.6      F 2        5   3   7   6   
+                                                        
+ 
+M 40014    40010    2.6      F 1        6   3   7   1   
++                                       ----------V--   
+P 40014    40010    2.6      F 1        5   3   7   5   
+                                                        
+ 
+M 40015    40010    2.6      F 1        6   3   7   6   
++                                       ----------^--   
+P 40015    40010    2.6      F 1        5   3   7   6   
+                                                        
+ 
+M 40016    40010    2.6      F 2        4   3   7   1   
++                                       ----------^--   
+P 40016    40010    2.6      F 2        5   3   8   5   
+                                                        
+ 
+M 40017                      M 1        4   2   10  9   
++                                       -------------   
+P 40017                      M 1        3   2   6   1   
+                                                        
+ 
+M 40018    40016    40017    M          4   3   7   5   
++                                       ----------^--   
+P 40018    40016    40017    M          3   2   6   1   
+                                                        
+ 
+M 40019    40016    40017    F          5   3   8   5   
++                                       --------==---   
+P 40019    40016    40017    F          4   2   10  9   
+                                                        
+ 
+M 40020    40016    40017    F 2        5   3   7   1   
++                                       --^-------V--   
+P 40020    40016    40017    F 2        4   2   10  1   
+                                                        
+________________________________________________________________________________
+ 
+ 
+ The above haplotype vector uses the actual allele names within the haplotype
+ representation. There is an option to instead use labels indicating from which
+ founder haplotype an allele is descended; with this option the allele flow
+ through the pedigree is even easier to see. Of course the actual allele names
+ associated with the labels are also provided. This option is batch item #46.2.
+ 
+ The above haplotype vector lists for each individual, in order: the letter
+ M or P indicating whether this line is their maternal or paternal haplotype,
+ the individual's name, their mother's name, their father's name, their sex,
+ and their trait phenotype, if any. The haplotype is then listed horizontally.
+ 
+ @ is used as the allele name when there is no information in this haplotype
+   vector to determine which allele is in that locus at that individual.
+   This occurs when a founder allele's descent through the pedigree does not
+   place it in any typed locus; this allele slot can be filled by ANY ALLELE.
+   If one must choose an allele, then the maximum likelihood solution is to
+   place into this slot the allele with largest frequency at that marker
+   (this option can be implemented using batch item #46.3).
+ 
+ Separating the maternal and paternal haplotypes is a line of symbols:
+ 
+ - is the default symbol;
+ ^ indicates recombination in this interval only in the maternal haplotype
+   (this symbol points towards the marker interval on the maternal haplotype);
+ V indicates recombination in this interval only in the paternal haplotype
+   (this symbol points towards the marker interval on the paternal haplotype);
+ | indicates recombination in both maternal and paternal haplotypes.
+ 
+ = highlights maternal or paternal alleles which have been inferred.
+   That is, these alleles were originally undetermined but in this
+   haplotype vector are identical-by-descent to alleles which are known.
+   (This symbol is not applied to untyped alleles that are unambiguously
+   determined by the other alleles which are typed within the pedigree data.)
+ 
+ * marks those non-founder ordered genotypes whose phase is not fixed in this
+   haplotype vector; however, the largest likelihood was found using the phase
+   shown above. Of course, phase is also not fixed at any heterozygous founder
+   genotype. This symbol is displayed outside the genotype's paternal allele.
+ 
+ Batch item #46.1 gives the option of listing these haplotypes vertically.
+ This may be more convenient for viewing large numbers of marker loci.
+ 
+ As mentioned above, for non-founders, the maternal haplotype is listed first,
+ the paternal second. For founders, although the order is arbitrary,
+ when refering to the haplotype that is listed first, we again use the
+ term 'maternal'; the second haplotype is again called the 'paternal'.
+ 
+ 
+ Information on EACH RECOMBINANT:
+ 
+ RUN  PED  PEDIGREE  PERSON     HAPLOTYPE  INTERVAL  INTERVAL SIZE
+ NUM  NUM    NAME     NAME       ORIGIN     NUMBER   (in Haldane cM)
+ 
+ 01   001   04       40002      maternal       3      18.300
+ 01   001   04       40004      paternal       3      18.300
+ 01   001   04       40014      paternal       3      18.300
+ 01   001   04       40015      maternal       3      18.300
+ 01   001   04       40016      maternal       3      18.300
+ 01   001   04       40018      maternal       3      18.300
+ 01   001   04       40020      maternal       1      15.840
+ 01   001   04       40020      paternal       3      18.300
+ 
+ 
+ The NUMBER OF RECOMBINANTS on each haplotype
+ [and the likelihood ratio of the recombination events vs. no recombination]
+ {and the minimum distance (in Haldane cM) between any TWO of the crossovers}:
+ 
+ RUN  PED  PEDIGREE  PERSON     ON THE MATERNAL           ON THE PATERNAL 
+ NUM  NUM    NAME     NAME             HAPLOTYPE                 HAPLOTYPE
+ 
+ 01   001   04       40002      1 [0.180986] {       }    0 [        ] {       }
+ 01   001   04       40004      0 [        ] {       }    1 [0.180986] {       }
+ 01   001   04       40014      0 [        ] {       }    1 [0.180986] {       }
+ 01   001   04       40015      1 [0.180986] {       }    0 [        ] {       }
+ 01   001   04       40016      1 [0.180986] {       }    0 [        ] {       }
+ 01   001   04       40018      1 [0.180986] {       }    0 [        ] {       }
+ 01   001   04       40020      1 [0.157086] {       }    1 [0.180986] {       }
+ 
+ 
+ Summary Table:
+ 
+RUN  PED    PED    STEPS   LOG-10     RECOMBINATIONS   HAPLOTYPES WITH r RECOMB:
+NUM  NUM    NAME   TAKEN  LIKELIHOOD  EXPECTED  SEEN   r=0  r=1  r=2  r=3  r>3
+ 
+01   001   04       60%    -60.61874    11.8      8    38    8    0    0    0   
+ 
+ 
+ This haplotype vector was found without regard to the trait locus.
+ 
+ The above pedigree was found on step number:                       873908
+ 
+________________________________________________________________________________
+ 

@@ -4,3 +4,20 @@ dist/*.exe
 *.exe
 *.zip
 *.dll
+
+# Local reference material, not part of the tool.
+/HaploPainter021.pl
+/haplopainter-1.08/
+/haplopainter-master/
+/HaploPainter1.043_win32/
+/_examples/
+/_tmp_sheet.py
+/R.jpg
+/pedigree-chart-example.png
+/pedigree-chart-example-1.png
+/pedigree-chart-template.png
+/icons/diagram.svg
+/icons/preview.html
+/开发文档.md
+/家系遗传图工具与数据参考.md
+/有健康问题的基因图 _ Visual Paradigm Online.html
